@@ -1,0 +1,76 @@
+{
+  "format": "nexora-save-recovery-candidate-v1",
+  "source": "NEXORA_OLD_DATA_BACKUP.tar / Chromium LevelDB 000018.log",
+  "recovery_candidate_sequence": 1185,
+  "recovery_candidate": {
+    "lv": 24,
+    "xp": 2,
+    "hp": 10,
+    "sw": 1,
+    "q": 9,
+    "sh": 3,
+    "kc": {
+      "gob": 73,
+      "wolf": 61,
+      "slime": 58,
+      "spider": 58,
+      "skela": 44,
+      "mage": 12,
+      "zombie": 34,
+      "bat": 55,
+      "skel": 46,
+      "orc": 12
+    },
+    "pf": {
+      "stage": 7,
+      "count": 0,
+      "timer": 0,
+      "smithAccepted": 1,
+      "keyGoblinCount": 12,
+      "keyOrin": 1,
+      "keyWolfCount": 8,
+      "keyFarmer": 1,
+      "keyPriest": 1,
+      "bossKey": 1
+    },
+    "dead": [
+      0,
+      1,
+      2
+    ],
+    "gates": [
+      1,
+      1,
+      1
+    ],
+    "x": 184,
+    "y": 605
+  },
+  "latest_record_sequence": 1194,
+  "latest_record": {
+    "lv": 1,
+    "xp": 6,
+    "hp": 6,
+    "sw": 0,
+    "q": 0,
+    "sh": 0,
+    "kc": {
+      "wolf": 2,
+      "gob": 1
+    },
+    "pf": {
+      "stage": -1,
+      "count": 0,
+      "timer": 0
+    },
+    "dead": [],
+    "gates": [
+      0,
+      0,
+      0
+    ],
+    "x": 184,
+    "y": 605
+  },
+  "warning": "Candidate is a historical Level 24 record, not the active latest save. Review/import as a recovery candidate only."
+}

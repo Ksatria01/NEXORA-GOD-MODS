@@ -1,0 +1,11 @@
+{
+  "name": "NEXORA GOD MODE",
+  "short_name": "NEXORA",
+  "description": "NEXORA God Mode control center",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080b14",
+  "theme_color": "#080b14",
+  "orientation": "portrait",
+  "icons": []
+}
